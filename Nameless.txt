@@ -5,9 +5,9 @@ end
 local MAINMENU_PLACEID = 72368345999613
 local MAIN_GAMEID = 6490954291
 local GH_GAMEID = 9509842868
-local SALVATION_GAMEID = 4327150583
+local SUPERNATIONS_GAMEID = 10658258369
 local BIZZARELINEAGE_GAMEID = 5130394318
-local DISCORD_INVITE = "https://discord.gg/uu57TArNU6"
+local DISCORD_INVITE = "https://discord.gg/Hx9V6rcqxF"
 
 local qot = (syn and syn.queue_on_teleport) or queue_on_teleport or (fluxus and fluxus.queue_on_teleport)
 if qot then
@@ -17,10 +17,10 @@ end
 local Notifications = loadstring(game:HttpGet("https://raw.githubusercontent.com/tacolift/notification-library/main/library.lua"))()
 
 
-local MAIN_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/GhoulRe.lua"))
+local MAIN_SCRIPT = loadstring(game:HttpGet("https://luarun.com/s/01a2ae5f-f333-7048-84c1-c6340d9fa5a5"))
 local Webhook_Script = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/jjs/refs/heads/main/extrav4"))
 local MAIN_MENU_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/GameTeleport.lua"))
-local SALVATION_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/salvation.lua"))
+local SUPERNATIONS_SCRIPT = loadstring(game:HttpGet("https://luarun.com/s/01a2aa0f-b4e7-7a7a-b2fc-a3820bf66b14"))
 local UNIVERSAL_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/Universal.lua"))
 local GHRE_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/GardenHoriz"))
 local BIZZARELINEAGE_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/bl.lua"))
@@ -40,8 +40,8 @@ elseif game.GameId == GH_GAMEID then
     task.wait(3)
     Webhook_Script()
     Notifications.Create("Nameless ⭐", "Loaded Garden Horizon Script.", 2, Color3.fromRGB(255,255,255))
-elseif game.GameId == SALVATION_GAMEID then
-    SALVATION_SCRIPT()
+elseif game.GameId == SUPERNATIONS_GAMEID then
+    SUPERNATIONS_SCRIPT()
     task.wait(3)
     Webhook_Script()
     Notifications.Create("Nameless ⭐", "Loaded Type Soul Script", 2, Color3.fromRGB(255,255,255))
